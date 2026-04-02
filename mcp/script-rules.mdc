@@ -1,0 +1,9 @@
+Convert test cases into Playwright JS code.
+
+Rules:
+1. Use Playwright
+2. Use async/await
+3. One test per test case
+4. Add console logs
+5. Capture screenshot on failure
+6. Return only code

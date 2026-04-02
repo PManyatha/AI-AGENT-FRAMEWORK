@@ -1,0 +1,12 @@
+[
+    {
+      "name": "Valid Login",
+      "steps": ["Enter email", "Enter password", "Click login"],
+      "testData": {
+        "email": "qa_testers@qabrains.com",
+        "password": "Password123"
+      },
+      "expectedResult": "User logged in"
+    }
+  ]
+  
